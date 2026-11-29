@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="bJdgFgG-MyTW42EzYc4G">
+    <mxGraphModel dx="1925" dy="1050" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-27" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="e_IY0Hw9WhfsLtKkTLbH-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="782.5" y="585" />
+              <mxPoint x="782.5" y="697" />
+              <mxPoint x="474" y="697" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-28" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Obtiene resultados&amp;nbsp;&lt;div&gt;de análisis&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.21" as="geometry">
+            <mxPoint x="-95" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-29" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="e_IY0Hw9WhfsLtKkTLbH-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-30" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Solicita servicios de&amp;nbsp;&lt;div&gt;videoconferencia&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0892" y="2" as="geometry">
+            <mxPoint x="3" y="25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-31" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="e_IY0Hw9WhfsLtKkTLbH-7">
+          <mxGeometry relative="1" x="0.0964" as="geometry">
+            <Array as="points">
+              <mxPoint x="844.9" y="585" />
+              <mxPoint x="844.9" y="700" />
+              <mxPoint x="1150" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-32" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Solicita el envío de&amp;nbsp;&lt;div&gt;notificaciones&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2102" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-33" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="e_IY0Hw9WhfsLtKkTLbH-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-34" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Intercambia información&lt;div&gt;&amp;nbsp;clínica&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4998" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="MediCore SPL" c4Type="Software System" c4Description="Plataforma configurable de gestión de salud digital para diferentes instituciones sanitarias." label="&lt;font style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="gnJ4WA9UIpYVi726Amtt-1">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontSize=15;" vertex="1">
+            <mxGeometry height="120" width="240" x="692" y="465" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Pasiente" c4Type="Person" c4Description="Reserva citas, consulta resultados y accede a videoconsultas." label="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="gnJ4WA9UIpYVi726Amtt-2">
+          <mxCell parent="1" style="html=1;fontSize=15;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="451" y="157" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Personal administrativo" c4Type="Person" c4Description="Gestiona pacientes, citas y facturación." label="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="gnJ4WA9UIpYVi726Amtt-3">
+          <mxCell parent="1" style="html=1;fontSize=15;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="1254" y="157" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-14" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="gnJ4WA9UIpYVi726Amtt-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-15" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Gestiona atenciones&amp;nbsp;&lt;div&gt;e historias clínicas&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3481" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Médico" c4Type="Person" c4Description="Gestiona historias clínicas y atenciones médicas." label="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="gnJ4WA9UIpYVi726Amtt-4">
+          <mxCell parent="1" style="html=1;fontSize=15;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="712" y="157" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Personal de enfermería" c4Type="Person" c4Description="Registra información asistencial y hospitalaria." label="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="gnJ4WA9UIpYVi726Amtt-5">
+          <mxCell parent="1" style="html=1;fontSize=15;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="987" y="157" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Personal de laboratorio" c4Type="Person" c4Description="Procesa análisis y registra resultados." label="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="gnJ4WA9UIpYVi726Amtt-6">
+          <mxCell parent="1" style="html=1;fontSize=15;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="190" y="157" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-20" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.984;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="gnJ4WA9UIpYVi726Amtt-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="387" y="580.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-21" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Gestiona medicamentos&amp;nbsp;&lt;div&gt;y recetas&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3567" y="1" as="geometry">
+            <mxPoint x="11" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Personal de farmacia" c4Type="Person" c4Description="Gestiona medicamentos y recetas." label="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="gnJ4WA9UIpYVi726Amtt-7">
+          <mxCell parent="1" style="html=1;fontSize=15;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="187" y="395" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-22" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.995;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="gnJ4WA9UIpYVi726Amtt-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1304" y="581.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-23" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Consulta reportes&amp;nbsp;&lt;div&gt;e indicadores&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5728" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Directivo" c4Type="Person" c4Description="Consulta reportes e indicadores gerenciales." label="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="gnJ4WA9UIpYVi726Amtt-8">
+          <mxCell parent="1" style="html=1;fontSize=15;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="1291" y="364" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Sistema de aseguradoras" c4Type="External Software System" c4Description="Gestiona el intercambio de información relacionada con convenios y facturación." label="&lt;font style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="e_IY0Hw9WhfsLtKkTLbH-5">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontSize=15;" vertex="1">
+            <mxGeometry height="120" width="240" x="120" y="682" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Sistemas externos de información sanitaria" c4Type="External Software System" c4Description="Intercambian información clínica mediante HL7 FHIR y HL7 v2." label="&lt;font style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="e_IY0Hw9WhfsLtKkTLbH-6">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontSize=15;" vertex="1">
+            <mxGeometry height="120" width="240" x="1294" y="689" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Proveedores de mensajería" c4Type="External Software System" c4Description="Permiten el envío de notificaciones por Email, SMS y WhatsApp." label="&lt;font style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="e_IY0Hw9WhfsLtKkTLbH-7">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontSize=15;" vertex="1">
+            <mxGeometry height="120" width="240" x="1030" y="815" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Sistema de analizadores de laboratorio" c4Type="External Software System" c4Description="Proporciona resultados de análisis clínicos." label="&lt;font style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="e_IY0Hw9WhfsLtKkTLbH-8">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontSize=15;" vertex="1">
+            <mxGeometry height="120" width="240" x="354" y="809" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Proveedor de videoconferencias" c4Type="External Software System" c4Description="Proporciona servicios de comunicación audiovisual." label="&lt;font style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="e_IY0Hw9WhfsLtKkTLbH-9">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontSize=15;" vertex="1">
+            <mxGeometry height="120" width="240" x="692" y="815" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-10" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="gnJ4WA9UIpYVi726Amtt-1">
+          <mxGeometry relative="1" x="0.0161" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="377.9" />
+              <mxPoint x="541" y="377.9" />
+              <mxPoint x="541" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-11" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Registra resultados&amp;nbsp;&lt;div&gt;de laboratorio&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3406" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-12" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="gnJ4WA9UIpYVi726Amtt-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-13" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Reserva citas y consulta&amp;nbsp;&lt;div&gt;información médica&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6404" y="-2" as="geometry">
+            <mxPoint x="20" y="31" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-16" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="gnJ4WA9UIpYVi726Amtt-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-17" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Registra información&amp;nbsp;&lt;div&gt;asistencial&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1642" y="1" as="geometry">
+            <mxPoint y="-42" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-18" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="gnJ4WA9UIpYVi726Amtt-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1304" y="370.3" />
+              <mxPoint x="1182.2" y="370.3" />
+              <mxPoint x="1182.2" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-19" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Gestiona pacientes, citas&amp;nbsp;&lt;div&gt;y facturación&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2865" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-25" edge="1" parent="1" source="gnJ4WA9UIpYVi726Amtt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="e_IY0Hw9WhfsLtKkTLbH-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-26" connectable="0" parent="e_IY0Hw9WhfsLtKkTLbH-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=15;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Intercambia información&amp;nbsp;&lt;div&gt;de facturación&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1553" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=none;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Las interacciones con los sistemas externos y los roles especializados dependen de las características seleccionadas en la configuración de cada producto de MediCore SPL.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="618" x="503" y="971" as="geometry" />
+        </mxCell>
+        <mxCell id="e_IY0Hw9WhfsLtKkTLbH-69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=none;" value=" &lt;strong&gt;&lt;font style=&quot;font-size: 36px;&quot;&gt;MediCore SPL — Diagrama de contexto (C4 nivel 1)&lt;/font&gt;&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="973" x="325.5" y="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
