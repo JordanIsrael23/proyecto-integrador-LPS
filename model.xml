@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+	<properties/>
+	<struct>
+		<and abstract="true" mandatory="true" name="MediCore">
+			<and abstract="true" mandatory="true" name="NucleoClinico">
+				<feature mandatory="true" name="GestionPacientes"/>
+				<feature mandatory="true" name="HistoriaClinica"/>
+				<feature mandatory="true" name="AgendaCitas"/>
+				<feature mandatory="true" name="AutenticacionRoles"/>
+				<feature mandatory="true" name="AuditoriaAccesos"/>
+				<feature mandatory="true" name="ReportesBasicos"/>
+			</and>
+			<or mandatory="true" name="Facturacion">
+				<feature name="PagoDirecto"/>
+				<feature name="ConvenioAseguradoras"/>
+			</or>
+			<and abstract="true" mandatory="true" name="ModulosEspecializados">
+				<and name="Hospitalizacion">
+					<feature mandatory="true" name="GestionCamas"/>
+					<feature name="Urgencias"/>
+				</and>
+				<and name="Laboratorio">
+					<feature name="IntegracionAnalizadores"/>
+					<feature name="ResultadosEnLinea"/>
+				</and>
+				<and name="Telemedicina">
+					<feature mandatory="true" name="Videoconsulta"/>
+					<feature name="RecetaDigital"/>
+				</and>
+				<feature name="Farmacia"/>
+			</and>
+			<alt abstract="true" mandatory="true" name="Despliegue">
+				<feature name="Nube"/>
+				<feature name="OnPremise"/>
+			</alt>
+			<or abstract="true" mandatory="true" name="CanalesAcceso">
+				<feature name="Web"/>
+				<feature name="AppMovil"/>
+				<feature name="KioscoAutoservicio"/>
+			</or>
+			<alt abstract="true" mandatory="true" name="NormativaRegional">
+				<feature name="Ecuador"/>
+				<feature name="Colombia"/>
+				<feature name="Mexico"/>
+			</alt>
+			<or name="Interoperabilidad">
+				<feature name="HL7FHIR"/>
+				<feature name="HL7v2"/>
+			</or>
+			<or name="Notificaciones">
+				<feature name="Email"/>
+				<feature name="SMS"/>
+				<feature name="WhatsApp"/>
+			</or>
+			<and name="Analitica">
+				<feature mandatory="true" name="DashboardGerencial"/>
+				<feature name="PrediccionDemanda"/>
+			</and>
+		</and>
+	</struct>
+	<constraints>
+		<rule>
+			<description>R1: Videoconsulta requires Nube</description>
+			<imp>
+				<var>Videoconsulta</var>
+				<var>Nube</var>
+			</imp>
+		</rule>
+		<rule>
+			<description>R2: Telemedicina requires (Web or AppMovil)</description>
+			<imp>
+				<var>Telemedicina</var>
+				<disj>
+					<var>Web</var>
+					<var>AppMovil</var>
+				</disj>
+			</imp>
+		</rule>
+		<rule>
+			<description>R3: ConvenioAseguradoras requires Interoperabilidad</description>
+			<imp>
+				<var>ConvenioAseguradoras</var>
+				<var>Interoperabilidad</var>
+			</imp>
+		</rule>
+		<rule>
+			<description>R4: IntegracionAnalizadores requires HL7v2</description>
+			<imp>
+				<var>IntegracionAnalizadores</var>
+				<var>HL7v2</var>
+			</imp>
+		</rule>
+		<rule>
+			<description>R5: PrediccionDemanda excludes OnPremise</description>
+			<imp>
+				<var>PrediccionDemanda</var>
+				<not>
+					<var>OnPremise</var>
+				</not>
+			</imp>
+		</rule>
+		<rule>
+			<description>R6: WhatsApp requires Nube</description>
+			<imp>
+				<var>WhatsApp</var>
+				<var>Nube</var>
+			</imp>
+		</rule>
+		<rule>
+			<description>R7: ResultadosEnLinea requires (Web or AppMovil)</description>
+			<imp>
+				<var>ResultadosEnLinea</var>
+				<disj>
+					<var>Web</var>
+					<var>AppMovil</var>
+				</disj>
+			</imp>
+		</rule>
+		<rule>
+			<description>R8: RecetaDigital requires HL7FHIR</description>
+			<imp>
+				<var>RecetaDigital</var>
+				<var>HL7FHIR</var>
+			</imp>
+		</rule>
+	</constraints>
+</featureModel>

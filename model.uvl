@@ -1,0 +1,86 @@
+features
+	MediCore 
+		mandatory
+			NucleoClinico 
+				mandatory
+					GestionPacientes 
+				mandatory
+					HistoriaClinica 
+				mandatory
+					AgendaCitas 
+				mandatory
+					AutenticacionRoles 
+				mandatory
+					AuditoriaAccesos 
+				mandatory
+					ReportesBasicos 
+		mandatory
+			Facturacion 
+				or
+					PagoDirecto 
+					ConvenioAseguradoras 
+		mandatory
+			ModulosEspecializados 
+				optional
+					Hospitalizacion 
+						mandatory
+							GestionCamas 
+						mandatory
+							Urgencias 
+				optional
+					Laboratorio 
+						optional
+							IntegracionAnalizadores 
+						optional
+							ResultadosEnLinea 
+				optional
+					Telemedicina 
+						mandatory
+							Videoconsulta 
+						mandatory
+							RecetaDigital 
+				optional
+					Farmacia 
+		mandatory
+			Despliegue 
+				alternative
+					Nube 
+					OnPremise 
+		mandatory
+			CanalesAcceso 
+				or
+					Web 
+					AppMovil 
+					KioscoAutoservicio 
+		mandatory
+			NormativaRegional 
+				alternative
+					Ecuador 
+					Colombia 
+					Mexico 
+		optional
+			Interoperabilidad 
+				or
+					HL7FHIR 
+					HL7v2 
+		optional
+			Notificaciones 
+				or
+					Email 
+					SMS 
+					WhatsApp 
+		optional
+			Analitica 
+				mandatory
+					DashboardGerencial 
+				mandatory
+					PrediccionDemanda 
+constraints
+	Videoconsulta => Nube
+	Telemedicina => (Web | AppMovil)
+	ConvenioAseguradoras => Interoperabilidad
+	IntegracionAnalizadores => HL7v2
+	PrediccionDemanda => ! OnPremise
+	WhatsApp => Nube
+	ResultadosEnLinea => (Web | AppMovil)
+	RecetaDigital => HL7FHIR
